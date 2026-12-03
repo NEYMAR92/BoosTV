@@ -8,13 +8,13 @@ const lang = Astro.params.lang as Lang;
 const all = await getArticles(lang);
 const hero = all.find((a) => a.data.featured) ?? all[0];
 const rest = all.filter((a) => a !== hero);
-const words = ['Rap FR', 'Rap US', 'Afro', 'Drill', 'Street', 'Clips', 'Sorties', 'Interviews', ...CATEGORIES.map((c) => catLabel[lang][c])];
+const words = [...CATEGORIES.map((c) => catLabel[lang][c]), 'Rap', 'Afro', 'Drill', 'Street', 'Mode', 'Good vibes'];
 ---
 <Base lang={lang}>
   <section class="intro wrap">
-    <h1>Get informed <span>or keep trying</span></h1>
+    <h1>{SITE.tagline[lang]}</h1>
   </section>
-  <div class="marquee" aria-hidden="true"><div>{[...words, ...words, ...words, ...words].map((w) => <span>{w} ■</span>)}</div></div>
+  <div class="marquee" aria-hidden="true"><div>{[...words, ...words, ...words, ...words].map((w) => <span>{w} ✦</span>)}</div></div>
   <div class="wrap">
     {all.length === 0 && <p class="empty">{t[lang].empty}</p>}
     {hero && (
@@ -42,7 +42,6 @@ const words = ['Rap FR', 'Rap US', 'Afro', 'Drill', 'Street', 'Clips', 'Sorties'
 </Base>
 <style>
   .intro { padding: 56px 0 40px; }
-  h1 { font-size: clamp(52px, 11vw, 140px); text-transform: uppercase; line-height: .92; }
-  h1 span { display: block; color: var(--yellow); }
+  h1 { font-size: clamp(48px, 10vw, 128px); text-transform: uppercase; line-height: .95; max-width: 11ch; color: var(--ink); }
   .empty { padding: 60px 0; font-size: 20px; text-align: center; }
 </style>

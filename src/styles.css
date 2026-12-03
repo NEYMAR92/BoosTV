@@ -1,35 +1,36 @@
 :root {
-  --bg: #1E1E21;          /* fond : gris anthracite (pas noir total) */
-  --surface: #2A2A2F;     /* cartes */
-  --black: #111113;
-  --text: #F4F1EA;
-  --muted: #A6A39D;
-  --line: rgba(255, 255, 255, .12);
-  --yellow: #FFD21F;      /* couleur signature */
-  --red: #FF4B33;
-  --blue: #4C8DFF;
-  --radius: 4px;
-  --shadow: 5px 5px 0 var(--yellow);
+  /* Palette noir & blanc */
+  --cream: #FFFFFF;     /* fond */
+  --ink: #111111;       /* noir : textes, bordures, ombres */
+  --ink-soft: #5C5C5C;  /* texte secondaire */
+  --peach: #FFFFFF;     /* fond des étiquettes de catégorie */
+  --pink: #111111;
+  --lavender: #F2F2F2;
+  --mint: #FFFFFF;
+  --sky: #FFFFFF;
+  --butter: #EDEDED;    /* survols et boutons */
+  --line: rgba(17, 17, 17, .14);
+  --grad: #111111;
+  --radius: 22px;
+  --shadow: 4px 4px 0 var(--ink);
   --display: 'Anton', Impact, sans-serif;
-  --body: 'Inter', system-ui, sans-serif;
+  --body: 'DM Sans', system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
-::selection { background: var(--yellow); color: var(--black); }
 .wrap { width: min(1200px, 100% - 32px); margin-inline: auto; }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; letter-spacing: .01em; margin: 0; }
-.tag { display: inline-block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; padding: 4px 10px; text-decoration: none; color: var(--black); background: var(--c, var(--yellow)); transform: skewX(-8deg); }
-.btn { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; padding: 12px 22px; background: var(--yellow); color: var(--black); text-decoration: none; transition: transform .15s, box-shadow .15s; }
-.btn:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--text); }
-.section-title { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 64px 0 24px; padding-bottom: 12px; border-bottom: 3px solid var(--text); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.08; letter-spacing: .01em; margin: 0; }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: 4px 12px; border-radius: 99px; border: 2px solid var(--ink); text-decoration: none; background: var(--c, var(--butter)); }
+.btn { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; padding: 10px 20px; border-radius: 99px; border: 2px solid var(--ink); background: var(--butter); text-decoration: none; box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.section-title { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 56px 0 24px; }
 .section-title h2 { font-size: clamp(30px, 5vw, 46px); text-transform: uppercase; }
-.section-title h2::before { content: ''; display: inline-block; width: .32em; height: .75em; background: var(--yellow); margin-right: .3em; transform: skewX(-10deg); }
-.section-title a { font-weight: 800; text-transform: uppercase; font-size: 14px; letter-spacing: .06em; white-space: nowrap; text-decoration: none; color: var(--yellow); }
+.section-title a { font-weight: 700; white-space: nowrap; }
 .grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
-.marquee { overflow: hidden; background: var(--yellow); color: var(--black); }
-.marquee div { display: flex; gap: 36px; width: max-content; padding: 10px 0; font-family: var(--display); font-size: 24px; text-transform: uppercase; animation: slide 30s linear infinite; }
+.marquee { overflow: hidden; background: var(--ink); color: var(--cream); border-block: 2px solid var(--ink); }
+.marquee div { display: flex; gap: 40px; width: max-content; padding: 10px 0; font-family: var(--display); font-size: 22px; text-transform: uppercase; animation: slide 28s linear infinite; }
 @keyframes slide { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee div { animation: none; } }

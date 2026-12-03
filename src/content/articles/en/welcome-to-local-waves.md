@@ -1,6 +1,6 @@
 ---
 title: "Welcome to Local Waves"
-description: "A new independent urban media outlet. Music, culture, lifestyle: here's what's coming."
+description: "A new urban media outlet: colourful and independent. Music, culture, lifestyle: here's what's coming."
 date: 2026-12-03
 category: culture
 cover: /images/covers/bienvenue.svg

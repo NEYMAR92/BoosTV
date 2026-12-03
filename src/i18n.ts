@@ -14,9 +14,9 @@ export const catLabel: Record<Lang, Record<Category, string>> = {
   en: { musique: 'Music', culture: 'Culture', lifestyle: 'Lifestyle' },
 };
 export const catColor: Record<Category, string> = {
-  musique: 'var(--yellow)',
-  culture: 'var(--red)',
-  lifestyle: 'var(--blue)',
+  musique: 'var(--peach)',
+  culture: 'var(--lavender)',
+  lifestyle: 'var(--mint)',
 };
 
 export const t = {

@@ -33,12 +33,12 @@ const index = (await getArticles(lang)).map((a) => ({
 <style>
   .s { max-width: 800px; padding: 56px 0; }
   h1 { font-size: clamp(48px, 9vw, 96px); text-transform: uppercase; margin-bottom: 24px; }
-  input { width: 100%; font: inherit; font-size: 22px; padding: 16px 22px; border: 2px solid var(--line); outline: none; background: var(--surface); color: var(--text); }
-  input:focus { border-color: var(--yellow); box-shadow: var(--shadow); }
+  input { width: 100%; font: inherit; font-size: 22px; padding: 16px 24px; border: 2px solid var(--ink); border-radius: 99px; box-shadow: var(--shadow); outline: none; background: #fff; }
+  input:focus { box-shadow: 6px 6px 0 var(--pink); }
   ul { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 14px; }
-  :global(#res a) { display: grid; gap: 4px; padding: 18px 22px; background: var(--surface); text-decoration: none; border-left: 4px solid var(--yellow); }
-  :global(#res a:hover) { background: #34343a; }
-  :global(#res small) { font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .08em; color: var(--yellow); }
+  :global(#res a) { display: grid; gap: 4px; padding: 18px 22px; background: #fff; border: 2px solid var(--ink); border-radius: 18px; text-decoration: none; }
+  :global(#res a:hover) { background: var(--butter); }
+  :global(#res small) { font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .08em; color: var(--ink-soft); }
   :global(#res strong) { font-family: var(--display); font-weight: 400; font-size: 24px; text-transform: uppercase; }
   #none { margin-top: 24px; font-size: 18px; }
 </style>
