@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { t, u } from '../i18n';
+---
+<Base lang="fr" title="404">
+  <section class="wrap nf">
+    <h1>404</h1>
+    <p>{t.fr.notFound}<br /><em>{t.en.notFound}</em></p>
+    <a class="btn" href={u('fr/')}>{t.fr.backHome}</a>
+  </section>
+</Base>
+<style>
+  .nf { text-align: center; padding: 80px 0; }
+  h1 { font-size: clamp(120px, 30vw, 260px); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p { font-size: 20px; margin-bottom: 32px; }
+</style>

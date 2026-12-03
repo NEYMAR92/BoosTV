@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LANGS, articleUrl, catLabel, getArticles, t, u, type Lang } from '../../i18n';
+export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Lang;
+const other: Lang = lang === 'fr' ? 'en' : 'fr';
+const index = (await getArticles(lang)).map((a) => ({
+  title: a.data.title, description: a.data.description, url: articleUrl(a),
+  cat: catLabel[lang][a.data.category], text: [a.data.title, a.data.description, a.data.tags.join(' '), a.body ?? ''].join(' '),
+}));
+---
+<Base lang={lang} title={t[lang].search} altUrl={u(`${other}/search/`)}>
+  <section class="wrap s">
+    <h1>{t[lang].search}</h1>
+    <input id="q" type="search" placeholder={t[lang].searchPlaceholder} autofocus />
+    <ul id="res"></ul>
+    <p id="none" hidden>{t[lang].noResults}</p>
+  </section>
+  <script is:inline define:vars={{ index }}>
+    const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const q = document.getElementById('q'), res = document.getElementById('res'), none = document.getElementById('none');
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    const run = () => {
+      const terms = norm(q.value).split(/\s+/).filter(Boolean);
+      const hits = terms.length ? index.filter((a) => terms.every((w) => norm(a.text).includes(w))) : [];
+      res.innerHTML = hits.map((a) => `<li><a href="${a.url}"><small>${esc(a.cat)}</small><strong>${esc(a.title)}</strong><span>${esc(a.description)}</span></a></li>`).join('');
+      none.hidden = !(terms.length && !hits.length);
+    };
+    q.addEventListener('input', run);
+    q.value = new URLSearchParams(location.search).get('q') || ''; run();
+  </script>
+</Base>
+<style>
+  .s { max-width: 800px; padding: 56px 0; }
+  h1 { font-size: clamp(48px, 9vw, 96px); text-transform: uppercase; margin-bottom: 24px; }
+  input { width: 100%; font: inherit; font-size: 22px; padding: 16px 24px; border: 2px solid var(--ink); border-radius: 99px; box-shadow: var(--shadow); outline: none; background: #fff; }
+  input:focus { box-shadow: 6px 6px 0 var(--pink); }
+  ul { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 14px; }
+  :global(#res a) { display: grid; gap: 4px; padding: 18px 22px; background: #fff; border: 2px solid var(--ink); border-radius: 18px; text-decoration: none; }
+  :global(#res a:hover) { background: var(--butter); }
+  :global(#res small) { font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .08em; color: var(--ink-soft); }
+  :global(#res strong) { font-family: var(--display); font-weight: 400; font-size: 24px; text-transform: uppercase; }
+  #none { margin-top: 24px; font-size: 18px; }
+</style>

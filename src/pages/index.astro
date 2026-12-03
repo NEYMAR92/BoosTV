@@ -1,0 +1,15 @@
+---
+import { u } from '../i18n';
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Local Waves</title>
+  <meta http-equiv="refresh" content={`0; url=${u('fr/')}`} />
+  <script is:inline define:vars={{ fr: u('fr/'), en: u('en/') }}>
+    location.replace((navigator.language || 'fr').toLowerCase().startsWith('fr') ? fr : en);
+  </script>
+</head>
+<body><a href={u('fr/')}>Local Waves</a></body>
+</html>

@@ -1,0 +1,14 @@
+---
+import { catColor, catLabel, u, type Lang, type Category } from '../i18n';
+interface Props { src?: string; alt: string; category: Category; lang: Lang; eager?: boolean; }
+const { src, alt, category, lang, eager } = Astro.props;
+const img = src ? (/^https?:/.test(src) ? src : u(src)) : undefined;
+---
+{img
+  ? <img class="cover" src={img} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  : <div class="cover ph" style={`--c:${catColor[category]}`} aria-hidden="true"><span>{catLabel[lang][category]}</span></div>}
+<style>
+  .cover { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+  .ph { display: grid; place-items: center; background: radial-gradient(circle at 25% 30%, #fff8 0 12%, transparent 13%), var(--c); }
+  .ph span { font-family: var(--display); font-size: 44px; text-transform: uppercase; opacity: .35; }
+</style>

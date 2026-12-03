@@ -1,0 +1,56 @@
+# Configuration de l'interface d'administration Pages CMS (https://app.pagescms.org)
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: articles-fr
+    label: "🇫🇷 Articles (Français)"
+    type: collection
+    path: src/content/articles/fr
+    filename: "{primary}.md"
+    view:
+      fields: [title, category, date, draft]
+      default: { sort: date, order: desc }
+    fields: &articleFields
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: description, label: "Chapô (résumé court)", type: text, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: category
+        label: Catégorie
+        type: select
+        required: true
+        options:
+          values:
+            - { value: musique, label: Musique }
+            - { value: culture, label: Culture }
+            - { value: lifestyle, label: Lifestyle }
+      - { name: cover, label: "Image de couverture", type: image }
+      - { name: author, label: Auteur, type: string }
+      - { name: translationKey, label: "Clé de traduction (identique dans la version FR et EN)", type: string }
+      - { name: featured, label: "À la une", type: boolean, default: false }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: draft, label: "Brouillon (non publié)", type: boolean, default: false }
+      - { name: body, label: Article, type: rich-text }
+
+  - name: articles-en
+    label: "🇬🇧 Articles (English)"
+    type: collection
+    path: src/content/articles/en
+    filename: "{primary}.md"
+    view:
+      fields: [title, category, date, draft]
+      default: { sort: date, order: desc }
+    fields: *articleFields
+
+  - name: settings
+    label: "⚙️ Réglages du site (réseaux sociaux)"
+    type: file
+    path: src/settings.json
+    format: json
+    fields:
+      - { name: instagram, label: "Lien Instagram", type: string }
+      - { name: tiktok, label: "Lien TikTok", type: string }
+      - { name: x, label: "Lien X (Twitter)", type: string }
+      - { name: youtube, label: "Lien YouTube", type: string }
+      - { name: email, label: "Email de contact", type: string }

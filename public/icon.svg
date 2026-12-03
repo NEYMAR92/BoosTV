@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="gi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB48F"/><stop offset=".35" stop-color="#FF8FB1"/><stop offset=".7" stop-color="#B79CFF"/><stop offset="1" stop-color="#7FD3FF"/></linearGradient></defs>
+<circle cx="100" cy="100" r="100" fill="url(#gi)"/>
+<path d="M81.53 118L45.27 118L45.27 28.63L63.15 28.63L63.15 102.77L81.53 102.77L81.53 118ZM117.40 118L95.62 118L86.02 28.63L103.49 28.63L108.41 85.04L113.44 28.63L130.10 28.63L134.87 85.04L139.64 28.63L157.32 28.63L147.57 118L126.14 118L121.67 74.99L117.40 118Z" fill="#1B1B3A"/>
+<path d="M40 150 C50.0 138.3 60.0 138.3 70.0 150 C80.0 161.7 90.0 161.7 100.0 150 C110.0 138.3 120.0 138.3 130.0 150 C140.0 161.7 150.0 161.7 160.0 150" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg>

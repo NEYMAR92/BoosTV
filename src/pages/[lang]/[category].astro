@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { LANGS, CATEGORIES, catLabel, catSlug, catColor, getArticles, t, u, type Lang, type Category } from '../../i18n';
+export const getStaticPaths = () =>
+  LANGS.flatMap((lang) => CATEGORIES.map((cat) => ({ params: { lang, category: catSlug[lang][cat] }, props: { cat } })));
+const lang = Astro.params.lang as Lang;
+const { cat } = Astro.props as { cat: Category };
+const list = (await getArticles(lang)).filter((a) => a.data.category === cat);
+const other: Lang = lang === 'fr' ? 'en' : 'fr';
+---
+<Base lang={lang} title={catLabel[lang][cat]} altUrl={u(`${other}/${catSlug[other][cat]}/`)}>
+  <section class="head" style={`--c:${catColor[cat]}`}>
+    <div class="wrap"><h1>{catLabel[lang][cat]}</h1></div>
+  </section>
+  <div class="wrap">
+    {list.length ? <div class="grid">{list.map((a) => <Card a={a} />)}</div> : <p class="empty">{t[lang].empty}</p>}
+  </div>
+</Base>
+<style>
+  .head { background: radial-gradient(circle at 85% 20%, #fff9 0 8%, transparent 9%), radial-gradient(circle at 10% 90%, #fff6 0 14%, transparent 15%), var(--c); border-bottom: 2px solid var(--ink); padding: 64px 0; margin-bottom: 48px; }
+  h1 { font-size: clamp(64px, 14vw, 160px); text-transform: uppercase; }
+  .empty { padding: 40px 0; font-size: 20px; text-align: center; }
+</style>

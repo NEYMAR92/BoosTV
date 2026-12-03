@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<rect width="1600" height="900" fill="#B8F0D8"/>
+<circle cx="1325" cy="591" r="388" fill="#B5E3FF" opacity=".85"/>
+<circle cx="582" cy="733" r="357" fill="#FFE9A0" opacity=".85"/>
+<circle cx="1369" cy="355" r="171" fill="#D6C6FF" opacity=".85"/>
+<circle cx="945" cy="363" r="246" fill="#B5E3FF" opacity=".85"/>
+<circle cx="1251" cy="119" r="412" fill="#FFE9A0" opacity=".85"/>
+<circle cx="120" cy="223" r="307" fill="#D6C6FF" opacity=".85"/>
+<circle cx="264" cy="756" r="286" fill="#B5E3FF" opacity=".85"/>
+<path d="M-50 607 Q50 662 150 607 Q250 552 350 607 Q450 662 550 607 Q650 552 750 607 Q850 662 950 607 Q1050 552 1150 607 Q1250 662 1350 607 Q1450 552 1550 607 Q1650 662 1750 607" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+<path d="M-50 282 Q50 322 150 282 Q250 242 350 282 Q450 322 550 282 Q650 242 750 282 Q850 322 950 282 Q1050 242 1150 282 Q1250 322 1350 282 Q1450 242 1550 282 Q1650 322 1750 282" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+<path d="M-50 611 Q50 676 150 611 Q250 546 350 611 Q450 676 550 611 Q650 546 750 611 Q850 676 950 611 Q1050 546 1150 611 Q1250 676 1350 611 Q1450 546 1550 611 Q1650 676 1750 611" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+<circle cx="280" cy="838" r="12" fill="#1B1B3A"/>
+<circle cx="1126" cy="285" r="17" fill="#1B1B3A"/>
+<circle cx="850" cy="367" r="16" fill="#1B1B3A"/>
+<circle cx="779" cy="236" r="8" fill="#1B1B3A"/>
+<circle cx="169" cy="180" r="8" fill="#1B1B3A"/>
+<circle cx="475" cy="674" r="9" fill="#1B1B3A"/>
+<circle cx="24" cy="496" r="15" fill="#1B1B3A"/>
+<circle cx="373" cy="269" r="10" fill="#1B1B3A"/>
+<circle cx="8" cy="149" r="12" fill="#1B1B3A"/>
+<circle cx="1094" cy="378" r="15" fill="#1B1B3A"/>
+</svg>

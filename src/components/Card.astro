@@ -1,0 +1,39 @@
+---
+import Cover from './Cover.astro';
+import { articleUrl, articleLang, catColor, catLabel, catSlug, formatDate, u, type Article } from '../i18n';
+interface Props { a: Article; big?: boolean; }
+const { a, big } = Astro.props;
+const lang = articleLang(a);
+const { title, description, category, cover, date } = a.data;
+---
+<article class:list={['card', { big }]}>
+  <a href={articleUrl(a)} class="img" tabindex="-1" aria-hidden="true"><Cover src={cover} alt={title} category={category} lang={lang} eager={big} /></a>
+  <div class="body">
+    <div class="meta">
+      <a class="tag" href={u(`${lang}/${catSlug[lang][category]}/`)} style={`--c:${catColor[category]}`}>{catLabel[lang][category]}</a>
+      <time datetime={date.toISOString()}>{formatDate(date, lang)}</time>
+    </div>
+    <h3><a href={articleUrl(a)}>{title}</a></h3>
+    {big && <p>{description}</p>}
+  </div>
+</article>
+<style>
+  .card { background: #fff; border: 2px solid var(--ink); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform .18s, box-shadow .18s; display: flex; flex-direction: column; }
+  .card:hover { transform: translate(-3px, -3px) rotate(-.3deg); box-shadow: 8px 8px 0 var(--ink); }
+  .img { display: block; border-bottom: 2px solid var(--ink); overflow: hidden; }
+  .img :global(.cover) { transition: transform .4s; }
+  .card:hover .img :global(.cover) { transform: scale(1.04); }
+  .body { padding: 18px 20px 22px; }
+  .meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--ink-soft); }
+  h3 { font-size: 26px; margin-top: 12px; text-transform: uppercase; }
+  h3 a { text-decoration: none; }
+  h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--pink); }
+  .big h3 { font-size: clamp(32px, 4.4vw, 52px); }
+  .big p { color: var(--ink-soft); font-size: 18px; margin: 12px 0 0; }
+  @media (min-width: 900px) {
+    .big { flex-direction: row; }
+    .big .img { flex: 1.35; border-bottom: 0; border-right: 2px solid var(--ink); }
+    .big .img :global(.cover) { height: 100%; aspect-ratio: auto; min-height: 420px; }
+    .big .body { flex: 1; padding: 36px; align-self: center; }
+  }
+</style>

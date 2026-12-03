@@ -1,0 +1,32 @@
+---
+import { SITE } from '../site';
+import { CATEGORIES, catLabel, catSlug, t, u, type Lang } from '../i18n';
+const { lang } = Astro.props as { lang: Lang };
+const socials = Object.entries(SITE.socials).filter(([, v]) => v);
+const names: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok', x: 'X', youtube: 'YouTube' };
+---
+<footer class="ftr">
+  <div class="wrap cols">
+    <div>
+      <img src={u('logo-white.svg')} alt="Local Waves" width="240" height="54" />
+      <p class="tagline">{SITE.tagline[lang]}</p>
+    </div>
+    <nav>
+      {CATEGORIES.map((c) => <a href={u(`${lang}/${catSlug[lang][c]}/`)}>{catLabel[lang][c]}</a>)}
+      <a href={u(`${lang}/about/`)}>{t[lang].about}</a>
+      <a href={u(`${lang}/rss.xml`)}>RSS</a>
+    </nav>
+    {socials.length > 0 && <nav>{socials.map(([k, v]) => <a href={v} target="_blank" rel="noopener">{names[k]}</a>)}</nav>}
+  </div>
+  <div class="wrap legal">© {new Date().getFullYear()} {SITE.name}. {t[lang].rights}</div>
+</footer>
+<style>
+  .ftr { margin-top: 96px; background: var(--ink); color: var(--cream); padding: 56px 0 28px; border-top: 6px solid transparent; border-image: var(--grad) 1; }
+  .cols { display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; }
+  .cols img { height: 48px; width: auto; }
+  .tagline { font-family: var(--display); font-size: 22px; text-transform: uppercase; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; margin: 14px 0 0; }
+  nav { display: flex; flex-direction: column; gap: 8px; }
+  nav a { text-decoration: none; font-weight: 500; opacity: .85; }
+  nav a:hover { opacity: 1; text-decoration: underline; }
+  .legal { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.15); font-size: 14px; opacity: .6; }
+</style>

@@ -1,0 +1,36 @@
+:root {
+  --cream: #FFF8EE;
+  --ink: #1B1B3A;
+  --ink-soft: #55557A;
+  --peach: #FFC2A6;
+  --pink: #FFB3CF;
+  --lavender: #D6C6FF;
+  --mint: #B8F0D8;
+  --sky: #B5E3FF;
+  --butter: #FFE9A0;
+  --line: rgba(27, 27, 58, .12);
+  --grad: linear-gradient(120deg, #FFB48F, #FF8FB1 35%, #B79CFF 70%, #7FD3FF);
+  --radius: 22px;
+  --shadow: 4px 4px 0 var(--ink);
+  --display: 'Anton', Impact, sans-serif;
+  --body: 'DM Sans', system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.wrap { width: min(1200px, 100% - 32px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.08; letter-spacing: .01em; margin: 0; }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: 4px 12px; border-radius: 99px; border: 2px solid var(--ink); text-decoration: none; background: var(--c, var(--butter)); }
+.btn { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; padding: 10px 20px; border-radius: 99px; border: 2px solid var(--ink); background: var(--butter); text-decoration: none; box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.section-title { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 56px 0 24px; }
+.section-title h2 { font-size: clamp(30px, 5vw, 46px); text-transform: uppercase; }
+.section-title a { font-weight: 700; white-space: nowrap; }
+.grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.marquee { overflow: hidden; background: var(--ink); color: var(--cream); border-block: 2px solid var(--ink); }
+.marquee div { display: flex; gap: 40px; width: max-content; padding: 10px 0; font-family: var(--display); font-size: 22px; text-transform: uppercase; animation: slide 28s linear infinite; }
+.marquee span:nth-child(3n+1) { color: var(--pink); } .marquee span:nth-child(3n+2) { color: var(--mint); } .marquee span:nth-child(3n) { color: var(--butter); }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee div { animation: none; } }
