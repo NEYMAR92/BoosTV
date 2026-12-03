@@ -1,6 +1,6 @@
 ---
 title: "Bienvenue sur Local Waves"
-description: "Un nouveau média urbain, coloré et indépendant. Musique, culture, lifestyle : voici ce qui t'attend ici."
+description: "Un nouveau média urbain et indépendant. Musique, culture, lifestyle : voici ce qui t'attend ici."
 date: 2026-12-03
 category: culture
 cover: /images/covers/bienvenue.svg
