@@ -30,7 +30,3 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.08; l
 .section-title h2 { font-size: clamp(30px, 5vw, 46px); text-transform: uppercase; }
 .section-title a { font-weight: 700; white-space: nowrap; }
 .grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
-.marquee { overflow: hidden; background: var(--ink); color: var(--cream); border-block: 2px solid var(--ink); }
-.marquee div { display: flex; gap: 40px; width: max-content; padding: 10px 0; font-family: var(--display); font-size: 22px; text-transform: uppercase; animation: slide 28s linear infinite; }
-@keyframes slide { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .marquee div { animation: none; } }

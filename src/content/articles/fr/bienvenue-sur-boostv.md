@@ -1,5 +1,5 @@
 ---
-title: "Bienvenue sur Local Waves"
+title: "Bienvenue sur BoosTV"
 description: "Un nouveau média urbain, coloré et indépendant. Musique, culture, lifestyle : voici ce qui t'attend ici."
 date: 2026-12-03
 category: culture
@@ -7,10 +7,10 @@ cover: /images/covers/bienvenue.svg
 author: La rédaction
 translationKey: welcome
 featured: true
-tags: [localwaves, édito]
+tags: [boostv, édito]
 ---
 
-**Local Waves**, c'est l'endroit où on capte les vagues avant qu'elles deviennent des tsunamis. Rap, afro, R&B, drill, mode, sneakers, cinéma : tout ce qui fait vibrer la culture urbaine, en France et ailleurs.
+**BoosTV**, c'est ton média boosté pour découvrir la musique et les cultures au-delà des frontières. Rap, afro, R&B, drill, mode, sneakers, cinéma : tout ce qui fait vibrer la culture urbaine, en France et ailleurs.
 
 ## Notre ligne
 

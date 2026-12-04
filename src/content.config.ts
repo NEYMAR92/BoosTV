@@ -9,7 +9,7 @@ const articles = defineCollection({
     date: z.coerce.date(),
     category: z.enum(['musique', 'culture', 'lifestyle']),
     cover: z.string().optional(),
-    author: z.string().default('Local Waves'),
+    author: z.string().default('BoosTV'),
     translationKey: z.string().optional(),
     featured: z.boolean().default(false),
     tags: z.array(z.string()).default([]),

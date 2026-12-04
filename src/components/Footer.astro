@@ -8,8 +8,9 @@ const names: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok'
 <footer class="ftr">
   <div class="wrap cols">
     <div>
-      <img src={u('logo-white.svg')} alt="Local Waves" width="240" height="54" />
-      <p class="tagline">{SITE.tagline[lang]}</p>
+      <img src={u('logo-white.svg')} alt="BoosTV" width="200" height="53" />
+      <p class="slogan">{SITE.slogan}</p>
+      <p class="desc">{SITE.tagline[lang]}</p>
     </div>
     <nav>
       {CATEGORIES.map((c) => <a href={u(`${lang}/${catSlug[lang][c]}/`)}>{catLabel[lang][c]}</a>)}
@@ -24,7 +25,8 @@ const names: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok'
   .ftr { margin-top: 96px; background: var(--ink); color: var(--cream); padding: 56px 0 28px;  }
   .cols { display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; }
   .cols img { height: 48px; width: auto; }
-  .tagline { font-family: var(--display); font-size: 22px; text-transform: uppercase; color: #fff; margin: 14px 0 0; }
+  .slogan { font-family: var(--display); font-size: 22px; text-transform: uppercase; color: #fff; margin: 14px 0 0; }
+  .desc { max-width: 38ch; margin: 6px 0 0; opacity: .75; font-size: 15px; }
   nav { display: flex; flex-direction: column; gap: 8px; }
   nav a { text-decoration: none; font-weight: 500; opacity: .85; }
   nav a:hover { opacity: 1; text-decoration: underline; }

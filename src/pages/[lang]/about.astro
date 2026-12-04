@@ -8,18 +8,18 @@ const other: Lang = lang === 'fr' ? 'en' : 'fr';
 ---
 <Base lang={lang} title={t[lang].about} altUrl={u(`${other}/about/`)}>
   <section class="wrap about">
-    <img src={u('logo-stacked.svg')} alt="Local Waves" width="300" height="275" />
+    <img src={u('logo-stacked.svg')} alt="BoosTV" width="300" height="79" />
     <div>
       <h1>{t[lang].about}</h1>
       {lang === 'fr' ? (
         <>
-          <p><strong>Local Waves</strong> est un média indépendant dédié à la musique urbaine, à la culture et au lifestyle. Rap, afro, R&B, drill, mode, sneakers, cinéma : on capte les vagues locales avant qu'elles deviennent mondiales.</p>
-          <p>Notre devise : <em>{SITE.tagline.fr}</em>.</p>
+          <p><strong>BoosTV</strong>, c'est {SITE.tagline.fr.charAt(0).toLowerCase() + SITE.tagline.fr.slice(1)}. Rap, afro, R&B, drill, mode, sneakers, cinéma : on te fait découvrir les artistes et les cultures d'ici et d'ailleurs.</p>
+          <p>Notre devise : <em>{SITE.slogan}</em>.</p>
         </>
       ) : (
         <>
-          <p><strong>Local Waves</strong> is an independent media outlet covering urban music, culture and lifestyle. Rap, afro, R&B, drill, fashion, sneakers, film: we catch local waves before they go global.</p>
-          <p>Our motto: <em>{SITE.tagline.en}</em>.</p>
+          <p><strong>BoosTV</strong> is {SITE.tagline.en.charAt(0).toLowerCase() + SITE.tagline.en.slice(1)}. Rap, afro, R&B, drill, fashion, sneakers, film: we bring you artists and cultures from here and everywhere.</p>
+          <p>Our motto: <em>{SITE.slogan}</em>.</p>
         </>
       )}
       {SITE.email && <p><a class="btn" href={`mailto:${SITE.email}`}>Contact</a></p>}

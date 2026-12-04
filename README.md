@@ -1,6 +1,8 @@
-# Local Waves
+# BoosTV
 
-> Get informed or keep trying.
+> Ton média boosté pour découvrir la musique et les cultures au-delà des frontières.
+>
+> *Get informed or keep trying.*
 
 Média urbain bilingue (FR/EN) : Musique, Culture, Lifestyle. Site construit avec [Astro](https://astro.build) et hébergé gratuitement sur GitHub Pages.
 
