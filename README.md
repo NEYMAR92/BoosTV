@@ -9,7 +9,7 @@ Média urbain bilingue (FR/EN) : Musique, Culture, Lifestyle. Site construit ave
 ## Écrire un article (sans coder)
 
 1. Va sur **https://app.pagescms.org** et connecte-toi avec GitHub.
-2. Ouvre le dépôt `local-waves`.
+2. Ouvre le dépôt `BoosTV`.
 3. Choisis **🇫🇷 Articles (Français)** ou **🇬🇧 Articles (English)**, puis **Ajouter**.
 4. Remplis le titre, le chapô, la catégorie, l'image, puis le texte, et enregistre.
 5. Le site se met à jour tout seul en 1 à 2 minutes.
@@ -23,7 +23,7 @@ Média urbain bilingue (FR/EN) : Musique, Culture, Lifestyle. Site construit ave
 ## Mise en ligne (une seule fois)
 
 Sur GitHub : **Settings → Pages → Source : GitHub Actions**.
-Le site sera visible sur `https://neymar92.github.io/local-waves/`.
+Le site sera visible sur `https://neymar92.github.io/BoosTV/`.
 
 ### Nom de domaine perso (optionnel)
 1. Settings → Pages → Custom domain : `tondomaine.fr`.
@@ -33,7 +33,7 @@ Le site sera visible sur `https://neymar92.github.io/local-waves/`.
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321/local-waves/
+npm run dev      # http://localhost:4321/BoosTV/
 npm run build
 ```
 
