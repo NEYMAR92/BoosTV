@@ -7,7 +7,7 @@ const path = Astro.url.pathname;
 ---
 <header class="hdr">
   <div class="wrap bar">
-    <a href={u(`${lang}/`)} class="logo" aria-label="BoosTV"><img src={u('logo.svg')} alt="BoosTV" width="190" height="50" /></a>
+    <a href={u(`${lang}/`)} class="logo" aria-label="BoosTV"><img src={u('logo.svg?v=2')} alt="BoosTV" width="190" height="50" /></a>
     <nav id="nav" class="nav">
       {CATEGORIES.map((c) => {
         const href = u(`${lang}/${catSlug[lang][c]}/`);

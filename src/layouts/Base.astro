@@ -17,7 +17,7 @@ const ogImage = new URL(image ?? u('og.png'), Astro.site).href;
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
-  <link rel="icon" href={u('icon.svg')} type="image/svg+xml" />
+  <link rel="icon" href={u('icon.svg?v=2')} type="image/svg+xml" />
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
