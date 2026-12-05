@@ -1,0 +1,32 @@
+---
+// Liste des comptes Instagram + emails (utilisée dans le pied de page et la page À propos)
+import { SITE, instaUrl } from '../site';
+const { dark = false } = Astro.props as { dark?: boolean };
+---
+<ul class:list={['contacts', { dark }]}>
+  {SITE.contacts.map((c) => (
+    <li>
+      <span class="label">{c.label}</span>
+      {c.instagram && (
+        <a href={instaUrl(c.instagram)} target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          @{c.instagram.replace(/^@/, '')}
+        </a>
+      )}
+      {c.email && (
+        <a href={`mailto:${c.email}`}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          {c.email}
+        </a>
+      )}
+    </li>
+  ))}
+</ul>
+<style>
+  .contacts { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+  li { display: grid; gap: 6px; }
+  .label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; opacity: .6; }
+  a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 500; word-break: break-all; }
+  a:hover { text-decoration: underline; }
+  svg { flex: none; }
+</style>

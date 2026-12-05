@@ -1,7 +1,9 @@
 {
-  "instagram": "",
+  "contacts": [
+    { "label": "France", "instagram": "boostv_fr", "email": "boostv.fr@gmail.com" },
+    { "label": "UK", "instagram": "boostv_uk", "email": "boostv.uk@gmail.com" }
+  ],
   "tiktok": "",
   "x": "",
-  "youtube": "",
-  "email": ""
+  "youtube": ""
 }

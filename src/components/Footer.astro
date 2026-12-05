@@ -1,9 +1,10 @@
 ---
 import { SITE } from '../site';
+import Contacts from './Contacts.astro';
 import { CATEGORIES, catLabel, catSlug, t, u, type Lang } from '../i18n';
 const { lang } = Astro.props as { lang: Lang };
 const socials = Object.entries(SITE.socials).filter(([, v]) => v);
-const names: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok', x: 'X', youtube: 'YouTube' };
+const names: Record<string, string> = { tiktok: 'TikTok', x: 'X', youtube: 'YouTube' };
 ---
 <footer class="ftr">
   <div class="wrap cols">
@@ -17,6 +18,12 @@ const names: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok'
       <a href={u(`${lang}/about/`)}>{t[lang].about}</a>
       <a href={u(`${lang}/rss.xml`)}>RSS</a>
     </nav>
+    {SITE.contacts.length > 0 && (
+      <div class="contact" id="contact">
+        <h2>{t[lang].contact}</h2>
+        <Contacts dark />
+      </div>
+    )}
     {socials.length > 0 && <nav>{socials.map(([k, v]) => <a href={v} target="_blank" rel="noopener">{names[k]}</a>)}</nav>}
   </div>
   <div class="wrap legal">© {new Date().getFullYear()} {SITE.name}. {t[lang].rights}</div>
@@ -27,6 +34,7 @@ const names: Record<string, string> = { instagram: 'Instagram', tiktok: 'TikTok'
   .cols img { height: 48px; width: auto; }
   .slogan { font-family: var(--display); font-size: 22px; text-transform: uppercase; color: #fff; margin: 14px 0 0; }
   .desc { max-width: 38ch; margin: 6px 0 0; opacity: .75; font-size: 15px; }
+  .contact h2 { font-size: 22px; text-transform: uppercase; margin-bottom: 14px; }
   nav { display: flex; flex-direction: column; gap: 8px; }
   nav a { text-decoration: none; font-weight: 500; opacity: .85; }
   nav a:hover { opacity: 1; text-decoration: underline; }

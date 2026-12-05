@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { SITE } from '../../site';
+import Contacts from '../../components/Contacts.astro';
 import { LANGS, t, u, type Lang } from '../../i18n';
 export const getStaticPaths = () => LANGS.map((lang) => ({ params: { lang } }));
 const lang = Astro.params.lang as Lang;
@@ -22,7 +23,13 @@ const other: Lang = lang === 'fr' ? 'en' : 'fr';
           <p>Our motto: <em>{SITE.slogan}</em>.</p>
         </>
       )}
-      {SITE.email && <p><a class="btn" href={`mailto:${SITE.email}`}>Contact</a></p>}
+      {SITE.contacts.length > 0 && (
+        <div class="contact">
+          <h2>{t[lang].contact}</h2>
+          <p class="intro">{t[lang].contactIntro}</p>
+          <Contacts />
+        </div>
+      )}
     </div>
   </section>
 </Base>
@@ -30,5 +37,8 @@ const other: Lang = lang === 'fr' ? 'en' : 'fr';
   .about { display: grid; gap: 48px; grid-template-columns: minmax(0, 300px) 1fr; align-items: center; padding: 72px 0; }
   h1 { font-size: clamp(48px, 8vw, 88px); text-transform: uppercase; margin-bottom: 16px; }
   p { font-size: 20px; max-width: 60ch; }
+  .contact { margin-top: 40px; padding: 28px; background: #fff; border: 2px solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .contact h2 { font-size: 32px; text-transform: uppercase; }
+  .contact .intro { font-size: 17px; margin: 8px 0 20px; color: var(--ink-soft); }
   @media (max-width: 720px) { .about { grid-template-columns: 1fr; padding: 40px 0; } .about img { max-width: 220px; } }
 </style>

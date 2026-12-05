@@ -39,6 +39,8 @@ export const t = {
     backHome: "Retour à l'accueil",
     switchLang: 'English',
     share: 'Partager',
+    contact: 'Nous contacter',
+    contactIntro: 'Une info, un projet, un artiste à nous faire découvrir ? Écris-nous ou envoie-nous un message sur Instagram.',
   },
   en: {
     latest: 'Latest news',
@@ -59,6 +61,8 @@ export const t = {
     backHome: 'Back to home',
     switchLang: 'Français',
     share: 'Share',
+    contact: 'Contact us',
+    contactIntro: 'News, a project, an artist we should discover? Email us or send us a message on Instagram.',
   },
 } satisfies Record<Lang, Record<string, string>>;
 

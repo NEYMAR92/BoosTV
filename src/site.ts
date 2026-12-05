@@ -1,6 +1,8 @@
-// Réglages généraux. Les réseaux sociaux et l'email se modifient dans
-// src/settings.json (ou depuis l'admin Pages CMS → "Réglages du site").
+// Réglages généraux. Les comptes Instagram, emails et autres réseaux se modifient
+// dans src/settings.json (ou depuis l'admin Pages CMS → "Réglages du site").
 import settings from './settings.json';
+
+export type Contact = { label: string; instagram?: string; email?: string };
 
 export const SITE = {
   name: 'BoosTV',
@@ -11,6 +13,9 @@ export const SITE = {
   },
   // Slogan (petite étiquette au-dessus du titre + pied de page)
   slogan: 'Get informed or keep trying',
-  socials: { instagram: settings.instagram, tiktok: settings.tiktok, x: settings.x, youtube: settings.youtube },
-  email: settings.email,
+  // Comptes officiels par pays (Instagram sans le @)
+  contacts: (settings.contacts ?? []) as Contact[],
+  socials: { tiktok: settings.tiktok, x: settings.x, youtube: settings.youtube },
 };
+
+export const instaUrl = (handle: string) => `https://www.instagram.com/${handle.replace(/^@/, '')}/`;

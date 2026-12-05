@@ -44,13 +44,19 @@ content:
     fields: *articleFields
 
   - name: settings
-    label: "⚙️ Réglages du site (réseaux sociaux)"
+    label: "⚙️ Réglages du site (Instagram, emails, réseaux)"
     type: file
     path: src/settings.json
     format: json
     fields:
-      - { name: instagram, label: "Lien Instagram", type: string }
+      - name: contacts
+        label: "Comptes officiels (Instagram + email)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Pays / nom affiché (ex : France, UK)", type: string }
+          - { name: instagram, label: "Compte Instagram (sans le @)", type: string }
+          - { name: email, label: "Email de contact", type: string }
       - { name: tiktok, label: "Lien TikTok", type: string }
       - { name: x, label: "Lien X (Twitter)", type: string }
       - { name: youtube, label: "Lien YouTube", type: string }
-      - { name: email, label: "Email de contact", type: string }
