@@ -1,9 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// Si tu utilises un nom de domaine perso (ex: boostv.fr) :
-//   site: 'https://boostv.fr' et supprime la ligne `base`.
+// Site publié sur le nom de domaine boostv.fr (GitHub Pages).
 export default defineConfig({
-  site: 'https://neymar92.github.io',
-  base: '/BoosTV',
+  site: 'https://boostv.fr',
 });

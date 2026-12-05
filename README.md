@@ -23,17 +23,19 @@ Média urbain bilingue (FR/EN) : Musique, Culture, Lifestyle. Site construit ave
 ## Mise en ligne (une seule fois)
 
 Sur GitHub : **Settings → Pages → Source : GitHub Actions**.
-Le site sera visible sur `https://neymar92.github.io/BoosTV/`.
+Le site sera visible sur `https://boostv.fr`.
 
-### Nom de domaine perso (optionnel)
-1. Settings → Pages → Custom domain : `tondomaine.fr`.
-2. Dans `astro.config.mjs` : `site: 'https://tondomaine.fr'` et supprime la ligne `base`.
+### Nom de domaine
+Le site est relié à **boostv.fr** (acheté chez OVH) :
+- Zone DNS OVH : 4 enregistrements A vers `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` et un CNAME `www` vers `neymar92.github.io.`
+- GitHub : Settings → Pages → Custom domain = `boostv.fr`, « Enforce HTTPS » coché.
+- Ne pas oublier de renouveler le domaine chaque année chez OVH.
 
 ## Pour les développeurs
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321/BoosTV/
+npm run dev      # http://localhost:4321/
 npm run build
 ```
 
