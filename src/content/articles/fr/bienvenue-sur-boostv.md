@@ -1,27 +1,27 @@
 ---
-title: "Bienvenue sur BoosTV"
-description: "Un nouveau média urbain, coloré et indépendant. Musique, culture, lifestyle : voici ce qui t'attend ici."
-date: 2026-12-03
+title: Bienvenue sur BoosTV
+description: >-
+  Un nouveau média indépendant qui vous fait découvrir ou redécouvrir des
+  artistes et des cultures à travers l'Europe et le monde.
+date: 2026-12-06
 category: culture
 cover: /images/covers/bienvenue.svg
-author: La rédaction
+author: L'équipe BoosTV
 translationKey: welcome
 featured: true
-tags: [boostv, édito]
+tags:
+  - boostv
+  - média
+draft: false
 ---
+**BoosTV**, c'est ton média boosté pour découvrir ou redécouvrir des artistes et des cultures à travers l’Europe et le monde. 
 
-**BoosTV**, c'est ton média boosté pour découvrir la musique et les cultures au-delà des frontières. Rap, afro, R&B, drill, mode, sneakers, cinéma : tout ce qui fait vibrer la culture urbaine, en France et ailleurs.
+## Notre vision
 
-## Notre ligne
-
-Pas de clash gratuit, pas de buzz vide. On veut des **news fiables**, des **chroniques honnêtes** et des **portraits** d'artistes qu'on n'a pas encore assez entendus.
+Proposer des articles originaux sur des artistes et des cultures qui méritent d'être en avant, .
 
 > Get informed or keep trying.
 
 ## Ce que tu vas trouver ici
 
-- **Musique** : sorties, chroniques d'albums, clips, interviews.
-- **Culture** : cinéma, séries, art, histoire du mouvement.
-- **Lifestyle** : mode, sneakers, food, voyages.
-
-*Cet article est un exemple : tu peux le modifier ou le supprimer depuis l'interface d'administration.*
+Rap, R&amp;B, Afro, cinéma...et tout ce qui fait vibrer la culture urbaine.
