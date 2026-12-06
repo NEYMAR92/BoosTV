@@ -18,7 +18,7 @@ draft: false
 
 ## Notre vision
 
-Proposer des articles originaux sur des artistes et des cultures qui méritent d'être en avant, .
+Proposer des articles originaux sur des artistes et des cultures qui méritent d'être en avant.
 
 > Get informed or keep trying.
 
