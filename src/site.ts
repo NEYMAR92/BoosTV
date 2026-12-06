@@ -9,7 +9,7 @@ export const SITE = {
   // Phrase d'accroche (grand titre de la page d'accueil)
   tagline: {
     fr: 'Ton média boosté pour découvrir la musique et les cultures au-delà des frontières',
-    en: 'Your boosted media to discover music and cultures beyond borders',
+    en: 'Your digital media outlet boosting music and culture beyond borders',
   },
   // Slogan (petite étiquette au-dessus du titre + pied de page)
   slogan: 'Get informed or keep trying',

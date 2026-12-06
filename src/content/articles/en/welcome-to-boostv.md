@@ -1,27 +1,27 @@
 ---
-title: "Welcome to BoosTV"
-description: "A new urban media outlet: colourful and independent. Music, culture, lifestyle: here's what's coming."
-date: 2026-12-03
+title: Welcome to BoosTV
+description: >-
+  A new independent media outlet helping you discover or rediscover artists
+  and cultures across Europe and around the world.
+date: 2026-12-06
 category: culture
 cover: /images/covers/bienvenue.svg
-author: The editors
+author: The BoosTV team
 translationKey: welcome
 featured: true
-tags: [boostv, editorial]
+tags:
+  - boostv
+  - media
+draft: false
 ---
+**BoosTV** is your boosted media outlet to discover or rediscover artists and cultures across Europe and around the world.
 
-**BoosTV** is your boosted media to discover music and cultures beyond borders. Rap, afro, R&B, drill, fashion, sneakers, film: everything that moves urban culture, in France and beyond.
+## Our vision
 
-## What we stand for
-
-No cheap beef, no empty buzz. We want **reliable news**, **honest reviews** and **profiles** of artists you haven't heard enough about yet.
+To publish original articles about artists and cultures that deserve to be in the spotlight.
 
 > Get informed or keep trying.
 
 ## What you'll find here
 
-- **Music**: releases, album reviews, videos, interviews.
-- **Culture**: film, TV, art, the history of the movement.
-- **Lifestyle**: fashion, sneakers, food, travel.
-
-*This is a sample article: you can edit or delete it from the admin interface.*
+Rap, R&B, Afro, film... and everything that makes urban culture vibrate.
