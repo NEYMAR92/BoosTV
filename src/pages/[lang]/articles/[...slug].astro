@@ -66,6 +66,10 @@ const shareUrl = new URL(articleUrl(a), Astro.site).href;
   .prose :global(a) { text-decoration-color: var(--pink); text-decoration-thickness: 3px; }
   .prose :global(img), .prose :global(iframe) { width: 100%; border-radius: 16px; border: 2px solid var(--ink); margin: 24px 0; }
   .prose :global(iframe) { aspect-ratio: 16 / 9; height: auto; }
+  .prose :global(.sources-title) { margin: 56px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+  .prose :global(.sources) { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
+  .prose :global(.sources li) { margin-bottom: 6px; }
+  .prose :global(.sources a) { color: var(--ink); text-decoration-thickness: 1px; word-break: break-word; }
   .prose :global(blockquote) { margin: 32px 0; padding: 20px 24px; background: var(--lavender); border: 2px solid var(--ink); border-radius: 16px; font-family: var(--display); font-size: 26px; line-height: 1.3; text-transform: uppercase; }
   .prose :global(blockquote p) { margin: 0; }
   .foot { padding-top: 24px; border-top: 2px dashed var(--line); }

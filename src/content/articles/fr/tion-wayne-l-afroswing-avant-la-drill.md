@@ -37,12 +37,9 @@ Cependant, le rappeur d’Edmonton n’oublie pas d’où il vient et publie son
 
 Depuis Tion Wayne s’est montré plus discret, mais continue d’envoyer des singles régulièrement, où il n’hésite pas à se mettre en danger avec des featurings improbables, et cela semble plutôt bien lui réussir. Mention spéciale à l’un de ses derniers singles, *Old Dilemma,* un sample du classique *Dilemma* de Nelly et Kelly Rowland, où Tion semble revenir à son premier amour des prod RnB. Un album est en préparation et devrait bientôt voir le jour. En attendant, il n’est jamais trop tard pour se réécouter ses classiques, de préférence en voiture, tournant dans la ville illuminée par les décorations de noël, rêvant grand...
 
-Sources :
+**Sources**
 
-[https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail](https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail)
-
-[https://www.vice.com/en/article/tion-wayne-uk-rap-interview/](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/)
-
-[https://youtu.be/eC\_0qGN--NA?si=bV0MRvhR7daTMTSw](https://youtu.be/eC_0qGN--NA?si=bV0MRvhR7daTMTSw)
-
-[https://youtu.be/uDgTqucCIiI?si=HoBwS8CTq8lZqBha](https://youtu.be/uDgTqucCIiI?si=HoBwS8CTq8lZqBha)
+- *The Guardian* – [« Rapper Tion Wayne: "Police don't want us to win, they want us in jail" »](https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail), 17 septembre 2021
+- *Vice* – [Interview de Tion Wayne](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/)
+- *Capital XTRA* (YouTube) – [« Tion Wayne Reveals the Reality Behind His Career »](https://youtu.be/eC_0qGN--NA)
+- *Tion Wayne* (YouTube) – [« The Tion Wayne Story – Episode 1 »](https://youtu.be/uDgTqucCIiI)

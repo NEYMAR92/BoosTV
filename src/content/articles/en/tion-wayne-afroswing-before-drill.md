@@ -35,12 +35,9 @@ Still, the Edmonton rapper never forgot where he came from, and released his fir
 
 Since then, Tion Wayne has kept a lower profile, but he keeps releasing singles regularly, never afraid to take risks with unexpected collaborations, and it seems to be paying off. Special mention goes to one of his latest singles, *Old Dilemma*, which samples Nelly and Kelly Rowland's classic *Dilemma*, and where Tion seems to return to his first love of R&amp;B beats. An album is in the works and should be out soon. In the meantime, it's never too late to revisit his classics, ideally in the car, riding through the city lit up with Christmas lights, dreaming big...
 
-Sources:
+**Sources**
 
-[https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail](https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail)
-
-[https://www.vice.com/en/article/tion-wayne-uk-rap-interview/](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/)
-
-[https://youtu.be/eC\_0qGN--NA](https://youtu.be/eC_0qGN--NA)
-
-[https://youtu.be/uDgTqucCIiI](https://youtu.be/uDgTqucCIiI)
+- *The Guardian* – ["Rapper Tion Wayne: 'Police don't want us to win, they want us in jail'"](https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail), 17 September 2021
+- *Vice* – [Tion Wayne interview](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/)
+- *Capital XTRA* (YouTube) – ["Tion Wayne Reveals the Reality Behind His Career"](https://youtu.be/eC_0qGN--NA)
+- *Tion Wayne* (YouTube) – ["The Tion Wayne Story – Episode 1"](https://youtu.be/uDgTqucCIiI)
