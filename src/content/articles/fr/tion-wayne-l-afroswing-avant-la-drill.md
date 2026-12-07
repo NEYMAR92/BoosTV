@@ -3,7 +3,7 @@ title: "Tion Wayne : l'afroswing avant la drill"
 description: >-
   Propulsé au-devant de la scène mondiale en 2020 avec des sons drill, le
   rappeur d’Edmonton s’était d’abord fait connaitre dans les années 2010, aux
-  UK, rappant sur des prods inspirées du R&B, puis avec des sons Afroswing,
+  UK, rappant sur des prods inspirées du R&B, puis avec des sons afroswing,
   style qu’il a fortement contribué à populariser. 
 date: 2026-12-07
 category: musique
