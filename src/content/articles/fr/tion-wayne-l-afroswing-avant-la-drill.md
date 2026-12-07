@@ -1,5 +1,5 @@
 ---
-title: Tion Wayne, l'afroswing avant la drill
+title: Tion Wayne, l'Afroswing Avant la Drill
 description: >-
   Propulsé au-devant de la scène mondiale en 2020 avec des sons drill, le
   rappeur d’Edmonton s’était d’abord fait connaitre dans les années 2010, aux
