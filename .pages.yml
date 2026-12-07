@@ -26,6 +26,7 @@ content:
             - { value: culture, label: Culture }
             - { value: lifestyle, label: Lifestyle }
       - { name: cover, label: "Image de couverture", type: image }
+      - { name: coverCredit, label: "Crédit photo / licence (ex : Photo : Nom / Wikimedia Commons – [CC BY-SA 4.0](lien))", type: string }
       - { name: author, label: Auteur, type: string }
       - { name: translationKey, label: "Clé de traduction (identique dans la version FR et EN)", type: string }
       - { name: featured, label: "À la une", type: boolean, default: false }

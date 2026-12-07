@@ -7,7 +7,8 @@ description: >-
   style qu’il a fortement contribué à populariser. 
 date: 2026-12-07
 category: musique
-cover: /images/Tion_wayne.webp
+cover: /images/tion-wayne.webp
+coverCredit: 'Photo : Oier Etxebarria / Wikimedia Commons – [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) (recadrée et éclaircie)'
 author: TDG
 translationKey: tion-wayne
 featured: false
@@ -37,7 +38,7 @@ Sources :
 
 [https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail](https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail)
 
-[https://www.vice.com/en/article/tion-wayne-uk-rap-interview/?](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/?utm_source=chatgpt.com)
+[https://www.vice.com/en/article/tion-wayne-uk-rap-interview/](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/)
 
 [https://youtu.be/eC\_0qGN--NA?si=bV0MRvhR7daTMTSw](https://youtu.be/eC_0qGN--NA?si=bV0MRvhR7daTMTSw)
 

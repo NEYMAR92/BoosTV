@@ -9,6 +9,8 @@ const articles = defineCollection({
     date: z.coerce.date(),
     category: z.enum(['musique', 'culture', 'lifestyle']),
     cover: z.string().optional(),
+    // Crédit / licence de la photo, ex : Photo : Nom / Wikimedia Commons – [CC BY-SA 4.0](https://...)
+    coverCredit: z.string().optional(),
     author: z.string().default('BoosTV'),
     translationKey: z.string().optional(),
     featured: z.boolean().default(false),
