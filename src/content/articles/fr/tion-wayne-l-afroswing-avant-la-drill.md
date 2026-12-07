@@ -8,10 +8,13 @@ description: >-
 date: 2026-12-07
 category: musique
 cover: /images/tion-wayne.webp
-coverCredit: 'Photo : Oier Etxebarria / Wikimedia Commons – [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) (recadrée et éclaircie)'
+coverCredit: >-
+  Photo : Oier Etxebarria / Wikimedia Commons – [CC BY-SA
+  4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) (recadrée et
+  éclaircie)
 author: TDG
 translationKey: tion-wayne
-featured: false
+featured: true
 tags:
   - tionwayne
   - drill
