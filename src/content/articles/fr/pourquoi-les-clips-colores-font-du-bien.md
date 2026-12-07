@@ -37,7 +37,7 @@ Sources :
 
 [https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail](https://www.theguardian.com/music/2021/sep/17/rapper-tion-wayne-police-dont-want-us-to-win-they-want-us-in-jail)
 
-[https://www.vice.com/en/article/tion-wayne-uk-rap-interview/?utm\_source=chatgpt.com](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/?utm_source=chatgpt.com)
+[https://www.vice.com/en/article/tion-wayne-uk-rap-interview/?](https://www.vice.com/en/article/tion-wayne-uk-rap-interview/?utm_source=chatgpt.com)
 
 [https://youtu.be/eC\_0qGN--NA?si=bV0MRvhR7daTMTSw](https://youtu.be/eC_0qGN--NA?si=bV0MRvhR7daTMTSw)
 
