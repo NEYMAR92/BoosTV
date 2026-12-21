@@ -8,7 +8,7 @@ description: >-
 date: 2026-12-21
 category: musique
 cover: /images/Typische_Bijlmer_flatgebouw_(a).jpg
-coverCredit: "Photo : Gijs Bolmeijer. CC BY-SA 4.0"
+coverCredit: "Photo : Gijs Bolmeijer/ Wikimedia commons - [CC BY-SA 4.0] "
 author: TDG
 translationKey: Bijlmer
 featured: false
