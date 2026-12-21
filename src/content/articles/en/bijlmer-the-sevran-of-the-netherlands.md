@@ -7,10 +7,8 @@ description: >-
   music scene.
 date: 2026-12-21
 category: musique
-cover: /images/2020_Geldershoofd_aan_Annie_Romeinplein_(1).jpg
-coverCredit: >-
-  Photo: Gijs Bolmeijer / Wikimedia Commons – [CC BY-SA
-  4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+cover: /images/bijlmer-geldershoofd.webp
+coverCredit: 'Photo: Ceescamel / Wikimedia Commons – [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)'
 author: TDG
 translationKey: Bijlmer
 featured: true

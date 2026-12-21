@@ -7,8 +7,8 @@ description: >-
   formation » de la scène urbaine néerlandaise.
 date: 2026-12-21
 category: musique
-cover: /images/bijlmer.webp
-coverCredit: 'Photo : Gijs Bolmeijer / Wikimedia Commons – [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
+cover: /images/bijlmer-geldershoofd.webp
+coverCredit: 'Photo : Ceescamel / Wikimedia Commons – [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
 author: TDG
 translationKey: Bijlmer
 featured: true
