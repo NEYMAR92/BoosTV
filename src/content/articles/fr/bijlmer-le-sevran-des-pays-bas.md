@@ -11,7 +11,7 @@ cover: /images/Typische_Bijlmer_flatgebouw_(a).jpg
 coverCredit: "Photo : Gijs Bolmeijer/ Wikimedia commons - [CC BY-SA 4.0] "
 author: TDG
 translationKey: Bijlmer
-featured: false
+featured: true
 tags:
   - Bijlmer
   - Amsterdam
