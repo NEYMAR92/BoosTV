@@ -1,9 +1,9 @@
 ---
 title: "Bijlmer: The South London of the Netherlands"
 description: >-
-  As Dutch duo SBMG have just sold out the Ziggo Dome twice, spotlight on
-  Bijlmer, their home neighbourhood and the true "academy" of the Dutch urban
-  music scene.
+  As Dutch duo SBMG have just sold out the Ziggo Dome, the biggest concert venue
+  of the Netherlands, twice in a row, spotlight on Bijlmer, their home
+  neighbourhood and the true "academy" of the Dutch urban music scene.
 date: 2026-12-21
 category: musique
 cover: /images/bijlmer-geldershoofd.webp
